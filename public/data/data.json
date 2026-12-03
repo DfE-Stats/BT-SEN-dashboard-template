@@ -1,0 +1,75 @@
+{
+  "SENSTAGE": {
+    "source": "custom",
+    "label": "SEN Stage",
+    "updated": "2026-11-30",
+    "variables": [
+      {
+        "code": "PROVISION",
+        "name": "Provision",
+        "type": "categorical",
+        "values": {
+          "1": "Total",
+          "2": "Mainstream",
+          "3": "Specialist Provision in Mainstream",
+          "4": "Special School"
+        }
+      },
+      {
+        "code": "SENSTAGE",
+        "name": "SEN Stage",
+        "type": "categorical",
+        "values": {
+          "1": "Stage 1",
+          "2": "Stage 2",
+          "3": "Statemented",
+          "4": "SEN Total",
+          "5": "Stage 1 Total",
+          "6": "Stage 2 Total",
+          "7": "Statemented Total"
+        }
+      },
+      {
+        "code": "YEARGROUP",
+        "name": "Year Group",
+        "type": "categorical",
+        "values": {
+          "1": "Nursery",
+          "2": "Reception",
+          "3": "Pre-school age",
+          "4": "Year 1",
+          "5": "Year 2",
+          "6": "Year 3",
+          "7": "Year 4",
+          "8": "Year 5",
+          "9": "Year 6",
+          "10": "Year 7",
+          "11": "Year 8",
+          "12": "Year 9",
+          "13": "Year 10",
+          "14": "Year 11",
+          "15": "Year 12",
+          "16": "Year 13",
+          "17": "Year 14",
+          "18": "Year 15"
+        }
+      },
+      {
+        "code": "TLIST(A1)",
+        "name": "Academic Year",
+        "type": "date",
+        "values": {
+          "2025/26": "2025/26"
+        }
+      },
+      {
+        "code": "VALUES",
+        "name": "Values",
+        "type": "numeric",
+        "values": {
+          "1": "SEN Count"
+        }
+      }
+    ]
+  }
+}

@@ -1,13 +1,22 @@
 export const config = {
     // Dashboard title
-    "title": "Dashboard template",
+    "title": "Special Educational Needs Aggregate Data",
 
     // Set order of page links and display text in navigation bar
     "navigation": [
-        { href: "index.html", text: "Home" },
-        { href: "page.html", text: "Page" },
-        { href: "user-notes.html", text: "User Notes" }  
-    ],
+  {
+    "href": "index.html",
+    "text": "Home"
+  },
+  {
+    "href": "sen-stage.html",
+    "text": "SEN Stage"
+  },
+  {
+    "href": "user-notes.html",
+    "text": "User Notes"
+  }
+],
     
     // Version of NISRA Data portal to use.
     // Enter "data" for the live portal or "pp" for the pre-production portal.
@@ -22,6 +31,8 @@ export const config = {
         "EXAMPLETABLE1",
         "EXAMPLETABLE2"
     ],
+
+    "custom": ["SENSTAGE"],
     
     "rateit": "link-to-rateit"
     
